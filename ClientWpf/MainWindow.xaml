@@ -1,0 +1,90 @@
+﻿<Window x:Class="ChatClient.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Chat"
+        Height="600"
+        Width="900">
+
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Margin="10">
+
+            <TextBlock Text="Nickname"/>
+
+            <TextBox Name="NicknameBox"
+                     Height="30"/>
+
+            <TextBlock Margin="0,10,0,0"
+                       Text="Color"/>
+
+            <ComboBox Name="ColorBox"
+                      Height="30">
+
+                <ComboBoxItem Content="Red"/>
+                <ComboBoxItem Content="Blue"/>
+                <ComboBoxItem Content="Green"/>
+                <ComboBoxItem Content="Yellow"/>
+                <ComboBoxItem Content="Orange"/>
+                <ComboBoxItem Content="Purple"/>
+
+            </ComboBox>
+
+            <Button Margin="0,10,0,0"
+                    Height="35"
+                    Content="Register"
+                    Click="Register_Click"/>
+
+            <Button Margin="0,10,0,0"
+                    Height="35"
+                    Content="Login"
+                    Click="Login_Click"/>
+
+            <TextBlock Margin="0,20,0,0"
+                       Text="Private User"/>
+
+            <TextBox Name="PrivateUserBox"
+                     Height="30"/>
+
+            <Button Margin="0,10,0,0"
+                    Height="35"
+                    Content="Open Private Chat"
+                    Click="OpenPrivate_Click"/>
+
+        </StackPanel>
+
+        <Grid Grid.Column="1">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="50"/>
+            </Grid.RowDefinitions>
+
+            <ListBox Name="MessagesBox"
+                     FontSize="16"/>
+
+            <Grid Grid.Row="1">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="120"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBox Name="MessageInput"
+                         Margin="5"/>
+
+                <Button Grid.Column="1"
+                        Margin="5"
+                        Content="Send"
+                        Click="Send_Click"/>
+
+            </Grid>
+
+        </Grid>
+
+    </Grid>
+</Window>
